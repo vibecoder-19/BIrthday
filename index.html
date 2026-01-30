@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday My Love 🍪🤍</title>
+
+  <!-- Google Fonts ->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating Particles Background -->
+  <div id="particles"></div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg">
+  </audio>
+
+
+
+  <!-- Music Toggle Button -->
+  <button id="musicBtn" class="music-btn">
+    <i class="fa-solid fa-music"></i>
+  </button>
+
+  <main class="container">
+    <!-- 💌 Romantic Message -->
+    <div class="glass-panel message-box">
+      <h1 id="title" class="title-font cursor"></h1>
+      <div class="message-content">
+        <p id="line1"></p>
+        <p id="line2"></p>
+        <p id="line3"></p>
+        <p id="line4"></p>
+        <h3 id="end" class="title-font"></h3>
+      </div>
+    </div>
+
+    <!-- ⏳ Relationship Clock -->
+    <div class="glass-panel timer-box">
+      <h2 class="sub-title" style="font-size: 2rem; margin-bottom: 10px;">Time Since We Are Together</h2>
+      <div id="timer" class="timer">
+        <div class="time-unit">
+          <span id="days">0</span>
+          <p>Days</p>
+        </div>
+        <div class="time-unit">
+          <span id="hours">0</span>
+          <p>Hours</p>
+        </div>
+        <div class="time-unit">
+          <span id="minutes">0</span>
+          <p>Mins</p>
+        </div>
+        <div class="time-unit">
+          <span id="seconds">0</span>
+          <p>Secs</p>
+        </div>
+      </div>
+      <p style="margin-top: 15px; font-style: italic; opacity: 0.8;">"Every second with you counts"</p>
+    </div>
+
+    <!-- 📸 Photo Gallery -->
+    <section class="gallery-section">
+      <h2 class="sub-title title-font">The moments of you I love the most</h2>
+
+      <div class="cards-container">
+        <!-- Card 1 -->
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <span>Open Me</span>
+            </div>
+            <div class="card-back">
+              <img src="pic1.jpg" alt="Memory 1">
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <span>Open Me</span>
+            </div>
+            <div class="card-back">
+              <img src="pic2.jpg" alt="Memory 2">
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <span>Open Me</span>
+            </div>
+            <div class="card-back">
+              <img src="pic3.jpg" alt="Memory 3">
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <span>Open Me</span>
+            </div>
+            <div class="card-back">
+              <img src="pic4.jpg" alt="Memory 4">
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <span>Open Me</span>
+            </div>
+            <div class="card-back">
+              <img src="pic5.jpg" alt="Memory 5">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
